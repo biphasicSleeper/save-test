@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Item" load_steps=6 format=3 uid="uid://ce13crarlqv3v"]
+
+[ext_resource type="Script" uid="uid://ld6p7a6c4o4h" path="res://Scripts/ResourceScripts/narration_line_script.gd" id="1_clefj"]
+[ext_resource type="Script" uid="uid://dq2f5rrqpudgj" path="res://Scripts/ResourceScripts/item_script.gd" id="1_gh4l2"]
+[ext_resource type="Script" uid="uid://5lxl1c0qw13i" path="res://Scripts/ResourceScripts/narration_full_script.gd" id="2_n340a"]
+
+[sub_resource type="Resource" id="Resource_526g7"]
+script = ExtResource("1_clefj")
+line = "Check text."
+metadata/_custom_type_script = "uid://ld6p7a6c4o4h"
+
+[sub_resource type="Resource" id="Resource_20s5y"]
+script = ExtResource("2_n340a")
+narration = Array[ExtResource("1_clefj")]([SubResource("Resource_526g7")])
+metadata/_custom_type_script = "uid://5lxl1c0qw13i"
+
+[resource]
+script = ExtResource("1_gh4l2")
+item_name = "Item"
+check_text = SubResource("Resource_20s5y")
+metadata/_custom_type_script = "uid://dq2f5rrqpudgj"

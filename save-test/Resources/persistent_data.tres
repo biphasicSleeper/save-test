@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="PersistentData" load_steps=3 format=3 uid="uid://bmjpmokf46mho"]
+
+[ext_resource type="Resource" uid="uid://clb1g1ve52yvp" path="res://Resources/player.tres" id="1_6ag5j"]
+[ext_resource type="Script" uid="uid://b8kbmji1j0tbk" path="res://Scripts/ResourceScripts/persistent_data_script.gd" id="1_yb2o3"]
+
+[resource]
+script = ExtResource("1_yb2o3")
+player_name = ExtResource("1_6ag5j")
+metadata/_custom_type_script = "uid://b8kbmji1j0tbk"

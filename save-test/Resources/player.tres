@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="PlayerInfo" load_steps=3 format=3 uid="uid://clb1g1ve52yvp"]
+
+[ext_resource type="Resource" uid="uid://6pljk6owl13v" path="res://Resources/inventory.tres" id="1_d1c14"]
+[ext_resource type="Script" uid="uid://dp4ygd8gbv8vb" path="res://Scripts/ResourceScripts/player_info_script.gd" id="1_k6arq"]
+
+[resource]
+script = ExtResource("1_k6arq")
+inventory = ExtResource("1_d1c14")
+metadata/_custom_type_script = "uid://dp4ygd8gbv8vb"
